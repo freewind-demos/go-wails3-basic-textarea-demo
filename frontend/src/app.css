@@ -1,0 +1,60 @@
+/* 整个窗口交给编辑区，不留页面滚动条。 */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* 纵向两行：编辑区占满剩余空间，统计条固定在底部。 */
+.editor {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 14px;
+  box-sizing: border-box;
+}
+
+/* textarea 去掉 sakura 给的边框和阴影，做成整块书写面。 */
+.editor-input {
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  resize: none;
+  background: transparent;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.editor-input:focus {
+  border: none;
+  box-shadow: none;
+}
+
+/* 底部统计条：等宽数字，四个统计项横排。 */
+.editor-stats {
+  display: flex;
+  gap: 26px;
+  padding-top: 12px;
+  border-top: 1px solid #e6e6e6;
+}
+
+.stat {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #9a9a9a;
+}
+
+.stat-value {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  color: #333;
+}
