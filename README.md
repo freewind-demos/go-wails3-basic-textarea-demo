@@ -34,6 +34,7 @@ pnpm run dev
 
 ## 注意事项
 
+- 窗口标题以「Wails · 」开头，多个框架的 demo 同时打开时也不会认错。
 - `frontend/dist` 被 `//go:embed` 嵌入二进制，所以直接 `go run .` 之前必须先 `pnpm run build`，否则应用会加载到空白页。
 - 服务方法的返回值通过 JSON 序列化，字段名由结构体上的 `json` tag 决定，两边必须保持一致。
 - 端口用 Vite 默认值 5173，没有额外配置。

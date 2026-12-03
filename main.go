@@ -37,7 +37,7 @@ func main() {
 
 	// 主窗口：URL "/" 表示加载前端入口 index.html。
 	app.Window.NewWithOptions(application.WebviewWindowOptions{
-		Title:            "Textarea",
+		Title:            "Wails · Textarea",
 		Width:            760,
 		Height:           540,
 		URL:              "/",
